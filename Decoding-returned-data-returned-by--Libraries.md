@@ -448,7 +448,7 @@ Full example of Agency ID: "726500"
             ]
         },
         {
-            "agencyName"Roskilde Bibliotekerne",
+            "agencyName": "Roskilde Bibliotekerne",
             "agencyId": "726500",
             "agencyType": "Folkebibliotek",
             "agencyEmail": "adm@roskilde.dk",
