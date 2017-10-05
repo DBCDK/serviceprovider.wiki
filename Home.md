@@ -10,6 +10,7 @@ aka "Serviceprovider" wiki
 | 1.0     | https://openplatform.dbc.dk/v1/     | Production                   | 2016-07 | **2017-12-31**  |
 
 ## Terminology
+<!--- And terminology AND graphics from draw.io to illustrate --->
 
 ## Data handling
 * Decoding returned data returned by ...
