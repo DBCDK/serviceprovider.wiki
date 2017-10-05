@@ -1,4 +1,4 @@
-# Decoding returned data returned by /Status
+# Decoding data returned by /Status
 
 Consists of 
 * /Status/Renew	Renew one or more loans
