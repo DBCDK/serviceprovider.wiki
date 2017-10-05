@@ -1,9 +1,7 @@
 # Open Platform wiki
 aka "Serviceprovider" wiki
 
-
-
-* Releases
+## Releases
 
 | Version | URL                                 | Environment                  | Release | End of life     |
 | ---     | ---                                 | ---                          | ---     | ---             |
@@ -11,6 +9,9 @@ aka "Serviceprovider" wiki
 | 2.0     | https://openplatform-stg.dbc.dk/v2/ | [Staging](v2-staging)        | 2017-09 | To be announced |
 | 1.0     | https://openplatform.dbc.dk/v1/     | Production                   | 2016-07 | **2017-12-31**  |
 
+## Terminology
+
+## Data handling
 * Decoding returned data returned by ...
    * [/Order](Decoding-data-returned-by--Order)
    * [/Libraries](Decoding-data-returned-by--Libraries)
