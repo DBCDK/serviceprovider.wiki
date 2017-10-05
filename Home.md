@@ -7,5 +7,5 @@ aka "Serviceprovider" wiki
 * Decoding returned data returned by ...
    * [/Order](Decoding-returned-data-returned-by--Order)
    * [/Libraries](Decoding-returned-data-returned-by--Libraries)
-   * [/Status](Decoding-returned-data-returned-by--Status)
+   * [/Status](Decoding-data-returned-by--Status)
 
