@@ -71,7 +71,7 @@ Bump limit raised from 20 to 50. This is the limit found in opensearch.
 ## Consistency on label names (Issue [#685](https://github.com/DBCDK/serviceprovider/issues/685) ) 
 Consistency on label names in returned JSON - like "creator"’ and "author" 
 
-Author should changed to creator (Issue (#633)[https://github.com/DBCDK/serviceprovider/issues/633] ) 
+Author should changed to creator (Issue [#633](https://github.com/DBCDK/serviceprovider/issues/633) ) 
 
 
 ## Normalization of date and time to ISO-format (Issue [#682](https://github.com/DBCDK/serviceprovider/issues/682) ) 
