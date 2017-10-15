@@ -9,6 +9,8 @@ aka "Serviceprovider" wiki
 | 2.0     | https://openplatform-stg.dbc.dk/v2/ | [Staging](v2-staging)        | 2017-09 | To be announced |
 | 1.0     | https://openplatform.dbc.dk/v1/     | Production                   | 2016-07 | **2017-12-31**  |
 
+[Changes in API structure from v.1 to v.2](changes-in-api-structure-from-v1-to-v2)
+
 ## Terminology
 <!--- And terminology AND graphics from draw.io to illustrate --->
 
