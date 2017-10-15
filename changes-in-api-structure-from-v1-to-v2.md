@@ -10,7 +10,8 @@ Community service contains endpoints for handling user profiles and user generat
 ## Expose images from cms ws (returned url part) (Issue [#752](https://github.com/DBCDK/serviceprovider/issues/752) )
 The backend (CMS) returning the url (e.g. files/725300/6c87a7b175d886f2107b6195832ce955f18e2c72.jpeg)  returns a correct valid url.
 
-## status/user expanded with borrower name, email and street address from openUserStatus (Issue [#749](https://github.com/DBCDK/serviceprovider/issues/749) )
+## status/user expanded (Issue [#749](https://github.com/DBCDK/serviceprovider/issues/749) )
+status/user expanded with borrower name, email and street address from openUserStatus 
 
 Borrower status expanded from
 ```
@@ -35,7 +36,7 @@ to
         "orders": [
 ```
 
-## Normalising agencyId and branchId (Issue [#743](https://github.com/DBCDK/serviceprovider/issues/743), [#769](https://github.com/DBCDK/serviceprovider/issues/769) and [#771](https://github.com/DBCDK/serviceprovider/issues/771) ) 
+## Normalization of agencyId and branchId (Issue [#743](https://github.com/DBCDK/serviceprovider/issues/743), [#769](https://github.com/DBCDK/serviceprovider/issues/769) and [#771](https://github.com/DBCDK/serviceprovider/issues/771) ) 
  
 Agency and branch is's are normalised to ISIL numbers (DK-999). Prefix "DK-" will be inserted by default.
 
@@ -67,7 +68,8 @@ Debt strukture is retured even if "amount" is "0".
 Bump limit raised from 20 to 50. This is the limit found in opensearch.
 
 
-## Consistency on names in it returned JSON - like "creator"’ and "author" (Issue [#685](https://github.com/DBCDK/serviceprovider/issues/685) ) 
+## Consistency on label names (Issue [#685](https://github.com/DBCDK/serviceprovider/issues/685) ) 
+Consistency on label names in returned JSON - like "creator"’ and "author" 
 
 Author should changed to creator (Issue (#633)[https://github.com/DBCDK/serviceprovider/issues/633] ) 
 
