@@ -115,9 +115,9 @@ These ISIL numbers will expand to:
 
 | ISIL | Country code 	| Type 			| Municipality	| Branch |
 | --- 		| --- 			| --- 		| --- 			| --- 		|
-| DK&#8209;820040 | DK- (Denmark)	| 8 (Research library)	| 2004 (The Royal Library)	| 0 (Roskilde University Library) |
-| DK-726500 | DK- (Denmark)	| 7 (public library)	| 265 (Roskilde) 	| 00 (Main library) |
-| DK-625503 | DK- (Denmark)	| 6 (School)		| 255 (now Roskilde) 	| 00 (Main library) |
+| DK&#8209;820040 | DK&#8209;&nbsp;(Denmark)	| 8&nbsp;(Research&nbsp;library)	| 2004&nbsp;(The&nbsp;Royal&nbsp;Library)	| 0&nbsp;(Roskilde&nbsp;University&nbsp;Library) |
+| DK&#8209;726500 | DK&#8209;&nbsp;(Denmark)	| 7&nbsp;(public&nbsp;library)	| 265&nbsp;(Roskilde) 	| 00&nbsp;(Main&nbsp;library) |
+| DK&#8209;625503 | DK&#8209;&nbsp;(Denmark)	| 6&nbsp;(School)		| 255&nbsp;(now&nbsp;Roskilde) 	| 00&nbsp;(Main&nbsp;library) |
 
 ### KL / Local Government Denmark 
 Kommunernes Landsforening 
