@@ -5,11 +5,30 @@ Bibliotek.dk is a portal for all Danish libraries: public libraries, specialized
 You can order most materials for pickup at your local library - some materials are online and gives you direct access to them. In some cases, you must be logged in and have chosen your library and saved your borrower data.
 (Source: [Bibliotek.dk](https://bibliotek.dk/eng) )
 
+<!---
+bibliotek.dk is the citizens’ portal to all the materials in Danish libraries. All borrowable materials can be requested electronically for collection at a person’s local library. The service is free to citizens. bibliotek.dk contains around 11 million items and is updated daily. It is operated and developed by DBC.
+Source: http://www.dbc.dk/english/national-tasks-ny
+--->
+
+
 ### Danbib
+<!---
 Danbib is a union catalogue database that contains bibliographic records with localization from Danish public libraries (all material types), Danish research libraries (preferably monographs and periodicals), Danish National Bibliography (Danish book inventory, Danish Music Catalog, Danish Periodic Record, Danish Music Recordings, Danish Article Index, Danish Review Index etc.) as well as records from the Library of Congress and the International ISSN Network.
 
 The database is produced for [Local Government Denmark](#kl--local-government-denmark) and the [Ministry of Culture](#ministry-of-culture-denmark) by [DBC](#dbc--danish-library-center)
 (Source: [Wikipedia](https://da.wikipedia.org/wiki/DanMARC2) )
+--->
+
+DanBib is the joint bibliographic superstructure system for the entire Danish library service.
+
+DanBib contains a shared bibliographic database of the National Bibliography and the holdings of all Danish libraries. The DanBib base contains around 28.5 million items and is updated daily.
+
+DanBib is both the joint national catalogue and the libraries’ digital infrastructure. The system also includes joint functions for inter-library loans, the reuse of bibliographic data, verification and redirection to relevant foreign databases.
+The use of shared technical and bibliographic standards binds DanBib and libraries’ local systems together.
+
+DanBib is made available as a basic service that can be supplemented with a number of other databases and services. It is operated and developed by [DBC](#DBC).
+
+(Source: [DBC](http://www.dbc.dk/english/national-tasks-ny) )
 
 ### danMARC2
 danMARC2 is the official Danish format for cataloging bibliographic data for library systems. It was developed in agreement between public libraries, research libraries and the National Biography and adopted in December 1996. It is a variant of the international format MARC, but danMARC2 contains inter alia special fields regarding library tax and Danish nouns that make the format incompatible with MARC.
@@ -66,6 +85,9 @@ The ISIL number will expand to:
 Kommunernes Landsforening 
 http://www.kl.dk/English/
 
+### MARC
+
+Refer to: [danMARC2](#danMARC2)
 
 ### Ministry of Culture (Denmark)
 The [Ministry of Culture Denmark](http://kum.dk/english) (Danish: Kulturministeriet) is a ministry of the Danish Government, with responsibility for culture, sport and media.
