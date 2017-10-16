@@ -125,7 +125,7 @@ http://www.kl.dk/English/
 
 ### MARC
 
-Refer to: [danMARC2](#danMARC2)
+Refer to: [danMARC2](#danmarc2)
 
 ### Ministry of Culture (Denmark)
 The [Ministry of Culture Denmark](http://kum.dk/english) (Danish: Kulturministeriet) is a ministry of the Danish Government, with responsibility for culture, sport and media.
