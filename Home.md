@@ -13,6 +13,9 @@ aka "Serviceprovider" wiki
 
 ## Terminology
 <!--- And terminology AND graphics from draw.io to illustrate --->
+1. General [intro to the danish library univers](Intro-to-danish-libraries)
+1. [Library terminology](Library-terminology)
+1. Endpoints in the Open Platform
 
 ## Data handling
 * Decoding returned data returned by ...
