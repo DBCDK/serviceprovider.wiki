@@ -3,6 +3,7 @@
 ### Bibliotek.dk
 Bibliotek.dk is a portal for all Danish libraries: public libraries, specialized libraries and academic libraries.
 You can order most materials for pickup at your local library - some materials are online and gives you direct access to them. In some cases, you must be logged in and have chosen your library and saved your borrower data.
+
 (Source: [Bibliotek.dk](https://bibliotek.dk/eng) )
 
 <!---
@@ -16,6 +17,7 @@ Source: http://www.dbc.dk/english/national-tasks-ny
 Danbib is a union catalogue database that contains bibliographic records with localization from Danish public libraries (all material types), Danish research libraries (preferably monographs and periodicals), Danish National Bibliography (Danish book inventory, Danish Music Catalog, Danish Periodic Record, Danish Music Recordings, Danish Article Index, Danish Review Index etc.) as well as records from the Library of Congress and the International ISSN Network.
 
 The database is produced for [Local Government Denmark](#kl--local-government-denmark) and the [Ministry of Culture](#ministry-of-culture-denmark) by [DBC](#dbc--danish-library-center)
+
 (Source: [Wikipedia](https://da.wikipedia.org/wiki/DanMARC2) )
 --->
 
@@ -32,6 +34,7 @@ DanBib is made available as a basic service that can be supplemented with a numb
 
 ### danMARC2
 danMARC2 is the official Danish format for cataloging bibliographic data for library systems. It was developed in agreement between public libraries, research libraries and the National Biography and adopted in December 1996. It is a variant of the international format MARC, but danMARC2 contains inter alia special fields regarding library tax and Danish nouns that make the format incompatible with MARC.
+
 (Source: [Wikipedia](https://da.wikipedia.org/wiki/DanMARC2) )
 
 ### DBC / Danish Library Center
@@ -46,8 +49,9 @@ DBC’s main task is to develop and maintain the bibliographic and IT infrastruc
 (Source: [DBC](http://www.dbc.dk/english) )
 
 ### ISIL
-Libraries and branches are identified by a unique ISIL-number. This ID is the only unique ID to reference a library or a branch. 
-ISIL is an international standard. ID for danish libraries are requested from Bibliotekskontoret at Slots og Kultursturelsen.(Ref!).
+Libraries and branches are identified by a unique [ISIL](https://english.slks.dk/libraries/library-standards/isil/)-number. This ID is the only unique ID to reference a library or a branch. 
+ISIL is an international standard. ID for danish libraries are requested from [Danish Agency for Culture and Palaces](https://english.slks.dk/libraries/). 
+Please refer to the [documentation](https://slks.dk/biblioteker/biblioteksstandarder/biblioteksnumre/) (in danish only)
 
 > **NOTE!** 
 > <br>
@@ -57,29 +61,63 @@ ISIL is an international standard. ID for danish libraries are requested from Bi
 
 Danish ISIL-numbers uses a "DK-" prefix followed by 6 digits. First digit is a type indicator:
 
-| Indicator | Type |
-| --- | --- |
-| 9 | ? |
-| 8 | Educational or research libraries |
-| 7 | Public libraries *1 |
-| 6 | ? |
-| 5 | ? |
+| Indicator | Type | Scope |
+| --- | --- | --- |
+| 9 | Nordic libraries | National |
+| 8 | Educational or research libraries | ISIL |
+| 7 | Public libraries *1 | ISIL |
+| 6 | Educational learning centers (i.e. School libraries) | ISIL |
+| 5 | Private libraries (Corporate or [Gymnasium](https://en.wikipedia.org/wiki/Gymnasium_(school)) ) | National |
+<!--
+| 4 | For internal use (DBC) | National |
+| 3 | Not used |  |
+| 2 | For internal use (DBC) | National |
+| 1 | Hidden or deleted libraries | National |
+--->
 
-For public libraries the type is followed by at three digit municipality number (ref!) and an two digit branch code. Main libraries is allways indicated by branch code "00" and the type option "H" in /libraries (ref!).
+<!---
+Høgskolen i Telemark (911069)
+Biblioteket
+N-3800 BØ i Telemark
+Telefon: +4735952548
+Email: bibbo@hit.no
+
+BibHit (150003)
+c/o Karen Williams 
+Silkeborg Bibliotek 
+Hostrupsgade 41 A
+8600 Silkeborg
+Telefon: 87 22 19 91
+
+329 Ringsted
+Biblioteksnummer Betjeningssted
+280341 Byskovskolen
+
+Oticon A/S. Biblioteket (500069)
+Kongevejen 243
+3070 Snekkersten
+Telefon: 42223522
+
+--->
+
+
+For public libraries the type is followed by a three digit municipality number (ref!) and a two digit branch code. Main libraries is always indicated by branch code "00" and the type option "H" in /libraries (ref!).
 
 Example:
 
 | ISIL      | Name |
 | ---       | --- |
-| DK-726500 | Roskilde Bibliotek |
+| DK-820040 | The Royal Library, Roskilde University Library 	| 
+| DK-726500 | Roskilde Bibliotek 	| 
+| DK-625503 | Margretheskolen, Roskilde | 
 
-The ISIL number will expand to:
+These ISIL numbers will expand to:
 
-| Country code 	| Type 			| Muncipality	| Branch |
-| --- 		| --- 			| --- 		| --- |
-| DK-		| 7 			| 265		| 00 |
-| Denmark	| public library 	| Roskilde 	| Main library |
-
+| ISIL | Country code 	| Type 			| Municipality	| Branch |
+| --- 		| --- 			| --- 		| --- 			| --- 		|
+| DK-820040 | DK- (Denmark)	| 8 (Research library)	| 2004 (The Royal Library)	| 0 (Roskilde University Library) |
+| DK-726500 | DK- (Denmark)	| 7 (public library)	| 265 (Roskilde) 	| 00 (Main library) |
+| DK-625503 | DK- (Denmark)	| 6 (School)		| 255 (now Roskilde) 	| 00 (Main library) |
 
 ### KL / Local Government Denmark 
 Kommunernes Landsforening 
