@@ -1,0 +1,75 @@
+## Library terminology
+
+### Bibliotek.dk
+Bibliotek.dk is a portal for all Danish libraries: public libraries, specialized libraries and academic libraries.
+You can order most materials for pickup at your local library - some materials are online and gives you direct access to them. In some cases, you must be logged in and have chosen your library and saved your borrower data.
+(Source: [Bibliotek.dk](https://bibliotek.dk/eng) )
+
+### Danbib
+Danbib is a union catalogue database that contains bibliographic records with localization from Danish public libraries (all material types), Danish research libraries (preferably monographs and periodicals), Danish National Bibliography (Danish book inventory, Danish Music Catalog, Danish Periodic Record, Danish Music Recordings, Danish Article Index, Danish Review Index etc.) as well as records from the Library of Congress and the International ISSN Network.
+
+The database is produced for [Local Government Denmark](#kl--local-government-denmark) and the [Ministry of Culture](#ministry-of-culture-denmark) by [DBC](#dbc--danish-library-center)
+(Source: [Wikipedia](https://da.wikipedia.org/wiki/DanMARC2) )
+
+### danMARC2
+danMARC2 is the official Danish format for cataloging bibliographic data for library systems. It was developed in agreement between public libraries, research libraries and the National Biography and adopted in December 1996. It is a variant of the international format MARC, but danMARC2 contains inter alia special fields regarding library tax and Danish nouns that make the format incompatible with MARC.
+(Source: [Wikipedia](https://da.wikipedia.org/wiki/DanMARC2) )
+
+### DBC / Danish Library Center
+
+[DBC](http://www.dbc.dk/english) is a public company, owned by [Local Government Denmark](#kl--local-government-denmark) and and the [Ministry of Culture](#ministry-of-culture-denmark). 
+DBC’s main task is to develop and maintain the bibliographic and IT infrastructure in the Danish libraries on the national level:
+
+* By taking care of registration of books, music, AV materials, Internet documents, articles and reviews in newspapers and magazines in the National Bibliography.
+* By developing and maintaining DanBib, the union catalogue of the Danish libraries and the infrastructure for the interlibrary loan. It comprises the national bibliography and the holdings of the libraries.
+* By developing and maintaining bibliotek.dk, which is the citizen’s access to all Danish publications and to the holdings of the Danish libraries.
+* DBC can with these solutions support the goal of the libraries: “to encourage enlightenment, education and cultural activities”. DBC’s solutions can comply with the needs of the knowledge society for comprehensive quality information of current interest, thereby contributing to innovation in the society.
+(Source: [DBC](http://www.dbc.dk/english) )
+
+### ISIL
+Libraries and branches are identified by a unique ISIL-number. This ID is the only unique ID to reference a library or a branch. 
+ISIL is an international standard. ID for danish libraries are requested from Bibliotekskontoret at Slots og Kultursturelsen.(Ref!).
+
+> **NOTE!** 
+> <br>
+> _NO_ other ID's (local or branch defined) are allowed!
+> <br>
+> The use of other ID's can break the structure in the databases and corrupt the interlibrary loan system.
+
+Danish ISIL-numbers uses a "DK-" prefix followed by 6 digits. First digit is a type indicator:
+
+| Indicator | Type |
+| --- | --- |
+| 9 | ? |
+| 8 | Educational or research libraries |
+| 7 | Public libraries *1 |
+| 6 | ? |
+| 5 | ? |
+
+For public libraries the type is followed by at three digit municipality number (ref!) and an two digit branch code. Main libraries is allways indicated by branch code "00" and the type option "H" in /libraries (ref!).
+
+Example:
+
+| ISIL      | Name |
+| ---       | --- |
+| DK-726500 | Roskilde Bibliotek |
+
+The ISIL number will expand to:
+
+| Country code 	| Type 			| Muncipality	| Branch |
+| --- 		| --- 			| --- 		| --- |
+| DK-		| 7 			| 265		| 00 |
+| Denmark	| public library 	| Roskilde 	| Main library |
+
+
+### KL / Local Government Denmark 
+Kommunernes Landsforening 
+http://www.kl.dk/English/
+
+
+### Ministry of Culture (Denmark)
+The [Ministry of Culture Denmark](http://kum.dk/english) (Danish: Kulturministeriet) is a ministry of the Danish Government, with responsibility for culture, sport and media.
+
+### RDA
+[Resource Description and Access (RDA)](https://en.wikipedia.org/wiki/Resource_Description_and_Access) is a standard for descriptive cataloguing initially released in June 2010,[1] providing instructions and guidelines on formulating bibliographic data. Intended for use by libraries and other cultural organizations such as museums and archives, RDA is the successor to Anglo-American Cataloguing Rules, Second Edition (AACR2).
+(Source: [Wikipedia](https://en.wikipedia.org/wiki/Resource_Description_and_Access))
