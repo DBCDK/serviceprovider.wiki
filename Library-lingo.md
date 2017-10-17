@@ -10,254 +10,255 @@ See [Library terminology](Library-terminology) for a description of the most sig
 
 | Dansk |English | Relation |
 | --- | --- | --- |
-| £ (Pundtegn)	| pound sign |	|
-| åbne hylder 	| open shelves, open stacks |	|
-| årgang (tidsskrift) 	| volume |	|
-| # (havelåge) 	| hash mark, number sign |	|
-| abonnement 	| subscription |	|
-| abonnere 	| subscribe |	|
-| accessionskatalog 	| catalog of acquisition |	|
-| adgang 	| access |	|
-| afdeling 	| department |	|
-| afgift (bøde) 	| fee |	|
-| afhentning udløbet 	| pick-up period expired |	|
-| aflevere 	| return, check-in |	|
-| akronym 	| acronym |	|
-| anden side 	| second page |	|
-| anerkendt 	| acknowledged |	|
-| ansættelse 	| recruitment |	|
-| ansættelsesstop 	| recruitment freeze |	|
-| ansøgning 	| application |	|
-| ansigt udadtil 	| public image |	|
-| anskaffe 	| acquire |	|
-| anskaffelse 	| acquisition |	|
-| anskaffet (undervejs) 	| in process |	|
-| avishylde 	| shelf, rack |	|
-| bøde 	| fine |	|
-| begrænse søgningen (at) 	| limit the search (to) |	|
-| begrebsordbog 	| thesaurus |	|
-| berettiget til 	| eligible for |	|
-| bestand 	| holdings |	|
-| bestandsoplysninger 	| holdings information |	|
-| betjent 	| guard |	|
-| bibliotek med åbne hylder 	| open access library |	|
-| bilag 	| appendix (flertal: appendices) |	|
-| bind 	| volume |	|
-| bindestreg 	| hyphen |	|
-| bladre (at) 	| browse (to) |	|
-| blanket 	| form |	|
-| bogmagasin 	| stackroom / stacks |	|
-| booleske operatorer 	| Boolean operators |	|
-| bruger (ikke registreret) 	| user |	|
-| bruger (registreret) 	| patron |	|
-| bruger-til-bruger 	| peer-to-peer |	|
-| bygningsforvaltning 	| technical department |	|
-| byråd 	| council |	|
-| ciffer 	| digit, number |	|
-| citat (gengivelse) 	| citation, quote |	|
-| citere 	| cite, quote |	|
-| CPR-nummer 	| civil registration number |	|
-| datafangst 	| data capture |	|
-| dele (at) 	| share (to) |	|
-| delmængde (udelukke) 	| difference (NOT) |	|
-| depot 	| repository |	|
-| digitalisere 	| digitise |	|
-| digitalisering 	| digitisation |	|
-| driftsikkerhed 	| realiability |	|
-| efternavn 	| surname, family name |	|
-| eksamensopgave 	| (examination) paper |	|
-| ekspedere (at) 	| deliver (at) |	|
-| ekspeditionen 	| front desk |	|
-| elevator 	| lift (UK), elevator (US) |	|
-| emneord 	| keyword |	|
-| få adgang til (at) 	| access (to) |	|
-| fælleskatalog 	| union catalogue |	|
-| fællesmængde (indsnævre) 	| intersection (AND) |	|
-| første side 	| first page |	|
-| fagblad 	| journal |	|
-| faglitteratur 	| non-fiction |	|
-| fagreferent (på vej ud) 	| subject specialist |	|
-| fagsal 	| open shelf area |	|
-| fagsal 	| reference room |	|
-| fejlsøgning 	| error tracing |	|
-| fejlsøgning 	| trouble shooting |	|
-| firma 	| firm |	|
-| fjernadgang 	| remote access |	|
-| fjernlån 	| interlibrary loan |	|
-| flerbindsværk 	| multivolume |	|
-| folder 	| leaflet |	|
-| folkebibliotek 	| municipal library |	|
-| foreningsmængde 	| union (OR) |	|
-| forespørgsel 	| query |	|
-| forfatterskab 	| authorship |	|
-| forhal 	| lobby |	|
-| forkortelse 	| abbreviation |	|
-| forlænge (at) 	| extend (to) |	|
-| forlænge (at) 	| prolong (to) |	|
-| forlænge lån 	| renew loan |	|
-| forlag 	| publisher |	|
-| forlag 	| publishing company |	|
-| form 	| skind |	|
-| formidle (at) 	| disseminate (to) e.g. information |	|
-| formidle (at) 	| pass on (to) e.g. knowledge |	|
-| formular 	| form |	|
-| fornavn 	| first name |	|
-| forny (at) 	| renew (to) |	|
-| forny lån 	| renew loan 	| forlænge lån |
-| forside 	| cover, front page |	|
-| forskningsbibliotek 	| research library |	|
-| foyer 	| lobby |	|
-| fremmødt låner 	| walk-in user |	|
-| fritekst 	| free text |	|
-| fritekstsøgning 	| free text search |	|
-| fuldtekst 	| full text |	|
-| fusion 	| merger |	|
-| garderobe 	| cloakroom |	|
-| gebyr 	| fee |	|
-| gemme (at) 	| save (to) |	|
-| genbrugskatalogisering 	| copy cataloguing |	|
-| genkendt 	| recognized |	|
-| gratis 	| free of charge |	|
-| høste internettet 	| harvest the internet |	|
-| halvårlig 	| biannual |	|
-| halvårs- 	| biannual |	|
-| haster 	| urgent |	|
-| henvendelse til biblioteket (ved) 	| contacting the library (by) |	|
-| hjemkaldelse 	| recall notice 	| påmindelse |
-| hjemmeside 	| website, homepage |	|
-| hylden (på) 	| shelf (on the) |	|
-| hylderne (på) 	| shelves (on the) |	|
-| indkøb 	| acquisition |	|
-| indskrænke søgning (at) 	| narrow (to) a search,<br>refine (to) a search |	|
-| indtaste 	| enter, key in, type |	|
-| initialer 	| initials |	|
-| inkasso 	| sent to the collector of debts |	|
-| inkonsekvent 	| inconsistent |	|
-| instruere (at) 	| instruct (to) e.g. users |	|
-| jokertegn 	| wildcard 	| maskering, trunkering |
-| katalogisere (at) 	| catalogue (to) 	| registrere |
-| kilde 	| source |	|
-| kildekritik 	| source criticism |	|
-| kommune 	| municipality |	|
-| kompaktreol 	| compact shelves, rolling stack |	|
-| komprimeret 	| dense |	|
-| konsekvent 	| consistent |	|
-| konto 	| account |	|
-| kontor 	| back office |	|
-| kortfattet 	| concise |	|
-| kvittering 	| receipt |	|
-| låner (registreret) 	| borrower |	|
-| låner (registreret) 	| registered user |	|
-| lånerkort 	| library card |	|
-| lærebøger 	| reserve materials, reserves, text books |	|
-| læseplan 	| curriculum |	|
-| læseplaner 	| curricula |	|
-| læsesal 	| reading room |	|
-| læsesal (overvåget) 	| reading room (supervised) |	|
-| løbende 	| periodically |	|
-| løbende 	| regularly |	|
-| løsblad 	| loose-leaf |	|
-| løsbladsystem 	| loose-leaf binder |	|
-| løsbladsystem 	| ring-binder |	|
-| leksikon 	| encyclopedia |	|
-| leverandør 	| supplier |	|
-| leveringstid 	| delivery time |	|
-| logiske operatorer 	| Boolean operators |	|
-| lower case letters 	|  |	|
-| lukket magasin 	| closed stacks |	|
-| lydbog 	| audio book |	|
-| lydoptagelse 	| recording |	|
-| magasin 	| stack |	|
-| maskering 	| masking 	| trunkering |
-| matriklen 	| enrolment list |	|
-| menubjælke 	| sidebar |	|
-| minuskler 	| lower case letters 	| store bogstaver, versaler |
-| monografiserie 	| series |	|
-| monografiserie 	| work in progress |	|
-| monografiserie 	| work in progress, standing order |	|
-| natlån 	| overnight only loan |	|
-| noder 	| sheet music |	|
-| nummer (af tidskrift) 	| issue |	|
-| nyeste nummer af tidskrift 	| current issue of periodical |	|
-| obligatorisk 	| mandatory, obligatory |	|
-| ombygning 	| conversion |	|
-| ombygning (omfattende reparation) 	| rebuilding |	|
-| ombygning (renovering) 	| renovation |	|
-| omskrive (at) 	| rephrase (to) |	|
-| omskrive (at) 	| rephrase (to), rewrite (to) |	|
-| opgave 	| assignment |	|
-| oplagret 	| stored |	|
-| opstillingssignatur 	| shelf mark |	|
-| ordning 	| scheme |	|
-| overenskomst (arbejdsmarkedet) 	| collective agreement |	|
-| oversigtsartikel 	| review article |	|
-| påmindelse 	| overdue notice, reminder |	|
-| pendle 	| commute |	|
-| pensa 	| syllabuses/syllabi |	|
-| pensum 	| syllabus |	|
-| periodikum 	| serial 	|  	| Periodika omfatter aviser, tidsskrifter (herunder brancheblade og magasiner), årspublikationer og visse serier (monografiserier) |
-| pinkode 	| PIN code |	|
-| pjece 	| folder, pamphlet |	|
-| pligtaflevering 	| legal deposit |	|
-| pligtafleveringsbibliotek 	| legal deposit library |	|
-| præsensbibliotek 	| reference library |	|
-| primærlitteratur 	| primary literature |	|
-| privat låner 	| walk-in user |	|
-| registrere (at) 	| register (to) 	| katalogisere |
-| reservere en bog (at) 	| place a hold on a book (to) |	|
-| søge (at) 	| search (to) |	|
-| søgefelt 	| query box |	|
-| søgeord 	| search terms |	|
-| søgestrategi 	| search strategy |	|
-| søgestreng 	| query |	|
-| søgevej 	| search path |	|
-| søgning 	| query |	|
-| samarbejde 	| cooperation |	|
-| samarbejdsudvalg 	| liaison committee |	|
-| semesterhylde 	| term shelf, semester shelf |	|
-| semesterlån 	| semester loan, semester loan |	|
-| serie 	| serial |	|
-| sidste interessedato 	| deadline, last date of interest |	|
-| skab (aflåseligt) 	| locker |	|
-| skema 	| form |	|
-| skind 	| hides |	|
-| små bogstaver (minuskler) 	| lower case letters 	| store bogstaver |
-| små bogstaver (minuskler) 	| lower case letters 	| versaler |
-| spørgsmål 	| question |	|
-| speciale (afhandling) 	| dissertation (phd) |	|
-| speciale (afsluttende opgave) 	| dissertation (phd), thesis (master) |	|
-| speciale (afsluttende opgave) 	| thesis (master) |	|
-| stående ordre 	| standing order 	| subskription |
-| store bogstaver (versaler) 	| capital letters, upper case letters 	| versaler, minuskler |
-| store bogstaver (Versaler) 	| upper case letters 	| små bogstaver |
-| stregkode 	| barcode |	|
-| studieområde 	| study area |	|
-| studiepladser 	| study carrels, study spaces |	|
-| subskription 	| standing order 	| stående order |
-| subskription 	| standing order |	|
-| sygesikringsbevis 	| national health insurance card (UK),<br>social security card (US) |	|
-| systematisere 	| classify |	|
-| systematisk opstilling 	| classified shelving |	|
-| tal 	| number, figure |	|
-| tidligere årgange 	| back issues |	|
-| tidsskrift 	| journal |	|
-| tidsskrifthylde 	| rack |	|
-| toårig 	| biennial |	|
-| trunkering 	| truncation |	|
-| turnus 	| rota |	|
-| udgiver 	| publisher |	|
-| udlåne (uden registrering) 	| lend (to) |	|
-| udlåne (udlånsnotere) 	| check-out books (to) |	|
-| udlånsafdeling 	| loan department |	|
-| udlånsautomat 	| self-service counter |	|
-| udlånsskranke 	| circulation desk |	|
-| udlånsskranke 	| loan desk |	|
-| udstede et lånerkort (at) 	| issue a library card (to) |	|
-| under anskaffelse 	| on order |	|
-| under transport 	| in transfer |	|
-| undtagelse 	| exception |	|
-| vagt (på) 	| duty (on) |	|
-| vagtplan 	| schedule |	|
-| vejviser 	| directory |	|
-| verificere (at) 	| verify (to) |	|
-| versaler 	| capital letters |	|
+| <a name="pund">£</a> (Pundtegn)	| pound sign |	|
+| <a name="åbne hylder">åbne hylder</a> 	| open shelves, open stacks |	|
+| <a name="årgang (tidsskrift)">årgang (tidsskrift)</a> 	| volume |	|
+| <a name="# (havelåge)"># (havelåge)</a> 	| hash mark, number sign |	|
+| <a name="abonnement">abonnement</a> 	| subscription |	|
+| <a name="abonnere">abonnere</a> 	| subscribe |	|
+| <a name="accessionskatalog">accessionskatalog</a> 	| catalog of acquisition |	|
+| <a name="adgang">adgang</a> 	| access |	|
+| <a name="afdeling">afdeling</a> 	| department |	|
+| <a name="afgift (bøde)">afgift (bøde)</a> 	| fee |	|
+| <a name="afhentning udløbet">afhentning udløbet</a> 	| pick-up period expired |	|
+| <a name="aflevere">aflevere</a> 	| return, check-in |	|
+| <a name="akronym">akronym</a> 	| acronym |	|
+| <a name="anden side">anden side</a> 	| second page |	|
+| <a name="anerkendt">anerkendt</a> 	| acknowledged |	|
+| <a name="ansættelse">ansættelse</a> 	| recruitment |	|
+| <a name="ansættelsesstop">ansættelsesstop</a> 	| recruitment freeze |	|
+| <a name="ansøgning">ansøgning</a> 	| application |	|
+| <a name="ansigt udadtil">ansigt udadtil</a> 	| public image |	|
+| <a name="anskaffe">anskaffe</a> 	| acquire |	|
+| <a name="anskaffelse">anskaffelse</a> 	| acquisition |	|
+| <a name="anskaffet (undervejs)">anskaffet (undervejs)</a> 	| in process |	|
+| <a name="avishylde">avishylde</a> 	| shelf, rack |	|
+| <a name="bøde">bøde</a> 	| fine |	|
+| <a name="begrænse søgningen (at)">begrænse søgningen (at)</a> 	| limit the search (to) |	|
+| <a name="begrebsordbog">begrebsordbog</a> 	| thesaurus |	|
+| <a name="berettiget til">berettiget til</a> 	| eligible for |	|
+| <a name="bestand">bestand</a> 	| holdings |	|
+| <a name="bestandsoplysninger">bestandsoplysninger</a> 	| holdings information |	|
+| <a name="betjent">betjent</a> 	| guard |	|
+| <a name="bibliotek med åbne hylder">bibliotek med åbne hylder</a> 	| open access library |	|
+| <a name="bilag">bilag</a> 	| appendix (flertal: appendices) |	|
+| <a name="bind">bind</a> 	| volume |	|
+| <a name="bindestreg">bindestreg</a> 	| hyphen |	|
+| <a name="bladre (at)">bladre (at)</a> 	| browse (to) |	|
+| <a name="blanket">blanket</a> 	| form |	|
+| <a name="bogmagasin">bogmagasin</a> 	| stackroom / stacks |	|
+| <a name="booleske operatorer">booleske operatorer</a> 	| Boolean operators |	|
+| <a name="bruger (ikke registreret)">bruger (ikke registreret)</a> 	| user |	|
+| <a name="bruger (registreret)">bruger (registreret)</a> 	| patron |	|
+| <a name="bruger-til-bruger">bruger-til-bruger</a> 	| peer-to-peer |	|
+| <a name="bygningsforvaltning">bygningsforvaltning</a> 	| technical department |	|
+| <a name="byråd">byråd</a> 	| council |	|
+| <a name="ciffer">ciffer</a> 	| digit, number |	|
+| <a name="citat (gengivelse)">citat (gengivelse)</a> 	| citation, quote |	|
+| <a name="citere">citere</a> 	| cite, quote |	|
+| <a name="CPR-nummer">CPR-nummer</a> 	| civil registration number |	|
+| <a name="datafangst">datafangst</a> 	| data capture |	|
+| <a name="dele (at)">dele (at)</a> 	| share (to) |	|
+| <a name="delmængde (udelukke)">delmængde (udelukke)</a> 	| difference (NOT) |	|
+| <a name="depot">depot</a> 	| repository |	|
+| <a name="digitalisere">digitalisere</a> 	| digitise |	|
+| <a name="digitalisering">digitalisering</a> 	| digitisation |	|
+| <a name="driftsikkerhed">driftsikkerhed</a> 	| realiability |	|
+| <a name="efternavn">efternavn</a> 	| surname, family name |	|
+| <a name="eksamensopgave">eksamensopgave</a> 	| (examination) paper |	|
+| <a name="ekspedere (at)">ekspedere (at)</a> 	| deliver (at) |	|
+| <a name="ekspeditionen">ekspeditionen</a> 	| front desk |	|
+| <a name="elevator">elevator</a> 	| lift (UK), elevator (US) |	|
+| <a name="emneord">emneord</a> 	| keyword |	|
+| <a name="få adgang til (at)">få adgang til (at)</a> 	| access (to) |	|
+| <a name="fælleskatalog">fælleskatalog</a> 	| union catalogue |	|
+| <a name="fællesmængde (indsnævre)">fællesmængde (indsnævre)</a> 	| intersection (AND) |	|
+| <a name="første side">første side</a> 	| first page |	|
+| <a name="fagblad">fagblad</a> 	| journal |	|
+| <a name="faglitteratur">faglitteratur</a> 	| non-fiction |	|
+| <a name="fagreferent (på vej ud)">fagreferent (på vej ud)</a> 	| subject specialist |	|
+| <a name="fagsal">fagsal</a> 	| open shelf area |	|
+| <a name="fagsal">fagsal</a> 	| reference room |	|
+| <a name="fejlsøgning">fejlsøgning</a> 	| error tracing |	|
+| <a name="fejlsøgning">fejlsøgning</a> 	| trouble shooting |	|
+| <a name="firma">firma</a> 	| firm |	|
+| <a name="fjernadgang">fjernadgang</a> 	| remote access |	|
+| <a name="fjernlån">fjernlån</a> 	| interlibrary loan |	|
+| <a name="flerbindsværk">flerbindsværk</a> 	| multivolume |	|
+| <a name="folder">folder</a> 	| leaflet |	|
+| <a name="folkebibliotek">folkebibliotek</a> 	| municipal library |	|
+| <a name="foreningsmængde">foreningsmængde</a> 	| union (OR) |	|
+| <a name="forespørgsel">forespørgsel</a> 	| query |	|
+| <a name="forfatterskab">forfatterskab</a> 	| authorship |	|
+| <a name="forhal">forhal</a> 	| lobby |	|
+| <a name="forkortelse">forkortelse</a> 	| abbreviation |	|
+| <a name="forlænge (at)">forlænge (at)</a> 	| extend (to) |	|
+| <a name="forlænge (at)">forlænge (at)</a> 	| prolong (to) |	|
+| <a name="forlænge lån">forlænge lån</a> 	| renew loan | [Forny](#forny-lån)	|
+| <a name="forlag">forlag</a> 	| publisher |	|
+| <a name="forlag">forlag</a> 	| publishing company |	|
+| <a name="form">form</a> 	| skind |	|
+| <a name="formidle (at)">formidle (at)</a> 	| disseminate (to) e.g. information |	|
+| <a name="formidle (at)">formidle (at)</a> 	| pass on (to) e.g. knowledge |	|
+| <a name="formular">formular</a> 	| form |	|
+| <a name="fornavn">fornavn</a> 	| first name |	|
+| <a name="forny (at)">forny (at)</a> 	| renew (to) |	|
+| <a name="forny lån">forny lån</a> 	| renew loan 	| forlænge lån |
+| <a name="forside">forside</a> 	| cover, front page |	|
+| <a name="forskningsbibliotek">forskningsbibliotek</a> 	| research library |	|
+| <a name="foyer">foyer</a> 	| lobby |	|
+| <a name="fremmødt låner">fremmødt låner</a> 	| walk-in user |	|
+| <a name="fritekst">fritekst</a> 	| free text |	|
+| <a name="fritekstsøgning">fritekstsøgning</a> 	| free text search |	|
+| <a name="fuldtekst">fuldtekst</a> 	| full text |	|
+| <a name="fusion">fusion</a> 	| merger |	|
+| <a name="garderobe">garderobe</a> 	| cloakroom |	|
+| <a name="gebyr">gebyr</a> 	| fee |	|
+| <a name="gemme (at)">gemme (at)</a> 	| save (to) |	|
+| <a name="genbrugskatalogisering">genbrugskatalogisering</a> 	| copy cataloguing |	|
+| <a name="genkendt">genkendt</a> 	| recognized |	|
+| <a name="gratis">gratis</a> 	| free of charge |	|
+| <a name="høste internettet">høste internettet</a> 	| harvest the internet |	|
+| <a name="halvårlig">halvårlig</a> 	| biannual |	|
+| <a name="halvårs-">halvårs-</a> 	| biannual |	|
+| <a name="haster">haster</a> 	| urgent |	|
+| <a name="henvendelse til biblioteket (ved)">henvendelse til biblioteket (ved)</a> 	| contacting the library (by) |	|
+| <a name="hjemkaldelse">hjemkaldelse</a> 	| recall notice 	| påmindelse |
+| <a name="hjemmeside">hjemmeside</a> 	| website, homepage |	|
+| <a name="hylden (på)">hylden (på)</a> 	| shelf (on the) |	|
+| <a name="hylderne (på)">hylderne (på)</a> 	| shelves (on the) |	|
+| <a name="indkøb">indkøb</a> 	| acquisition |	|
+| <a name="indskrænke søgning (at)">indskrænke søgning (at)</a> 	| narrow (to) a search,<br>refine (to) a search |	|
+| <a name="indtaste">indtaste</a> 	| enter, key in, type |	|
+| <a name="initialer">initialer</a> 	| initials |	|
+| <a name="inkasso">inkasso</a> 	| sent to the collector of debts |	|
+| <a name="inkonsekvent">inkonsekvent</a> 	| inconsistent |	|
+| <a name="instruere (at)">instruere (at)</a> 	| instruct (to) e.g. users |	|
+| <a name="jokertegn">jokertegn</a> 	| wildcard 	| maskering, trunkering |
+| <a name="katalogisere (at)">katalogisere (at)</a> 	| catalogue (to) 	| registrere |
+| <a name="kilde">kilde</a> 	| source |	|
+| <a name="kildekritik">kildekritik</a> 	| source criticism |	|
+| <a name="kommune">kommune</a> 	| municipality |	|
+| <a name="kompaktreol">kompaktreol</a> 	| compact shelves, rolling stack |	|
+| <a name="komprimeret">komprimeret</a> 	| dense |	|
+| <a name="konsekvent">konsekvent</a> 	| consistent |	|
+| <a name="konto">konto</a> 	| account |	|
+| <a name="kontor">kontor</a> 	| back office |	|
+| <a name="kortfattet">kortfattet</a> 	| concise |	|
+| <a name="kviklån">kviklån</a> 	| short loan  |	|
+| <a name="kvittering">kvittering</a> 	| receipt |	|
+| <a name="låner (registreret)">låner (registreret)</a> 	| borrower |	|
+| <a name="låner (registreret)">låner (registreret)</a> 	| registered user |	|
+| <a name="lånerkort">lånerkort</a> 	| library card |	|
+| <a name="lærebøger">lærebøger</a> 	| reserve materials, reserves, text books |	|
+| <a name="læseplan">læseplan</a> 	| curriculum |	|
+| <a name="læseplaner">læseplaner</a> 	| curricula |	|
+| <a name="læsesal">læsesal</a> 	| reading room |	|
+| <a name="læsesal (overvåget)">læsesal (overvåget)</a> 	| reading room (supervised) |	|
+| <a name="løbende">løbende</a> 	| periodically |	|
+| <a name="løbende">løbende</a> 	| regularly |	|
+| <a name="løsblad">løsblad</a> 	| loose-leaf |	|
+| <a name="løsbladsystem">løsbladsystem</a> 	| loose-leaf binder |	|
+| <a name="løsbladsystem">løsbladsystem</a> 	| ring-binder |	|
+| <a name="leksikon">leksikon</a> 	| encyclopedia |	|
+| <a name="leverandør">leverandør</a> 	| supplier |	|
+| <a name="leveringstid">leveringstid</a> 	| delivery time |	|
+| <a name="logiske operatorer">logiske operatorer</a> 	| Boolean operators |	|
+| <a name="lower case letters">lower case letters</a> 	|  |	|
+| <a name="lukket magasin">lukket magasin</a> 	| closed stacks |	|
+| <a name="lydbog">lydbog</a> 	| audio book |	|
+| <a name="lydoptagelse">lydoptagelse</a> 	| recording |	|
+| <a name="magasin">magasin</a> 	| stack |	|
+| <a name="maskering">maskering</a> 	| masking 	| trunkering |
+| <a name="matriklen">matriklen</a> 	| enrolment list |	|
+| <a name="menubjælke">menubjælke</a> 	| sidebar |	|
+| <a name="minuskler">minuskler</a> 	| lower case letters 	| store bogstaver, versaler |
+| <a name="monografiserie">monografiserie</a> 	| series |	|
+| <a name="monografiserie">monografiserie</a> 	| work in progress |	|
+| <a name="monografiserie">monografiserie</a> 	| work in progress, standing order |	|
+| <a name="natlån">natlån</a> 	| overnight only loan |	|
+| <a name="noder">noder</a> 	| sheet music |	|
+| <a name="nummer (af tidskrift)">nummer (af tidskrift)</a> 	| issue |	|
+| <a name="nyeste nummer af tidskrift">nyeste nummer af tidskrift</a> 	| current issue of periodical |	|
+| <a name="obligatorisk">obligatorisk</a> 	| mandatory, obligatory |	|
+| <a name="ombygning">ombygning</a> 	| conversion |	|
+| <a name="ombygning (omfattende reparation)">ombygning (omfattende reparation)</a> 	| rebuilding |	|
+| <a name="ombygning (renovering)">ombygning (renovering)</a> 	| renovation |	|
+| <a name="omskrive (at)">omskrive (at)</a> 	| rephrase (to) |	|
+| <a name="omskrive (at)">omskrive (at)</a> 	| rephrase (to), rewrite (to) |	|
+| <a name="opgave">opgave</a> 	| assignment |	|
+| <a name="oplagret">oplagret</a> 	| stored |	|
+| <a name="opstillingssignatur">opstillingssignatur</a> 	| shelf mark |	|
+| <a name="ordning">ordning</a> 	| scheme |	|
+| <a name="overenskomst (arbejdsmarkedet)">overenskomst (arbejdsmarkedet)</a> 	| collective agreement |	|
+| <a name="oversigtsartikel">oversigtsartikel</a> 	| review article |	|
+| <a name="påmindelse">påmindelse</a> 	| overdue notice, reminder |	|
+| <a name="pendle">pendle</a> 	| commute |	|
+| <a name="pensa">pensa</a> 	| syllabuses/syllabi |	|
+| <a name="pensum">pensum</a> 	| syllabus |	|
+| <a name="periodikum">periodikum</a> 	| serial 	|  	| Periodika omfatter aviser, tidsskrifter (herunder brancheblade og magasiner), årspublikationer og visse serier (monografiserier) |
+| <a name="pinkode">pinkode</a> 	| PIN code |	|
+| <a name="pjece">pjece</a> 	| folder, pamphlet |	|
+| <a name="pligtaflevering">pligtaflevering</a> 	| legal deposit |	|
+| <a name="pligtafleveringsbibliotek">pligtafleveringsbibliotek</a> 	| legal deposit library |	|
+| <a name="præsensbibliotek">præsensbibliotek</a> 	| reference library |	|
+| <a name="primærlitteratur">primærlitteratur</a> 	| primary literature |	|
+| <a name="privat låner">privat låner</a> 	| walk-in user |	|
+| <a name="registrere (at)">registrere (at)</a> 	| register (to) 	| katalogisere |
+| <a name="reservere en bog (at)">reservere en bog (at)</a> 	| place a hold on a book (to) |	|
+| <a name="søge (at)">søge (at)</a> 	| search (to) |	|
+| <a name="søgefelt">søgefelt</a> 	| query box |	|
+| <a name="søgeord">søgeord</a> 	| search terms |	|
+| <a name="søgestrategi">søgestrategi</a> 	| search strategy |	|
+| <a name="søgestreng">søgestreng</a> 	| query |	|
+| <a name="søgevej">søgevej</a> 	| search path |	|
+| <a name="søgning">søgning</a> 	| query |	|
+| <a name="samarbejde">samarbejde</a> 	| cooperation |	|
+| <a name="samarbejdsudvalg">samarbejdsudvalg</a> 	| liaison committee |	|
+| <a name="semesterhylde">semesterhylde</a> 	| term shelf, semester shelf |	|
+| <a name="semesterlån">semesterlån</a> 	| semester loan, semester loan |	|
+| <a name="serie">serie</a> 	| serial |	|
+| <a name="sidste interessedato">sidste interessedato</a> 	| deadline, last date of interest |	|
+| <a name="skab (aflåseligt)">skab (aflåseligt)</a> 	| locker |	|
+| <a name="skema">skema</a> 	| form |	|
+| <a name="skind">skind</a> 	| hides |	|
+| <a name="små bogstaver (minuskler)">små bogstaver (minuskler)</a> 	| lower case letters 	| store bogstaver |
+| <a name="små bogstaver (minuskler)">små bogstaver (minuskler)</a> 	| lower case letters 	| versaler |
+| <a name="spørgsmål">spørgsmål</a> 	| question |	|
+| <a name="speciale (afhandling)">speciale (afhandling)</a> 	| dissertation (phd) |	|
+| <a name="speciale (afsluttende opgave)">speciale (afsluttende opgave)</a> 	| dissertation (phd), thesis (master) |	|
+| <a name="speciale (afsluttende opgave)">speciale (afsluttende opgave)</a> 	| thesis (master) |	|
+| <a name="stående ordre">stående ordre</a> 	| standing order 	| subskription |
+| <a name="store bogstaver (versaler)">store bogstaver (versaler)</a> 	| capital letters, upper case letters 	| versaler, minuskler |
+| <a name="store bogstaver (Versaler)">store bogstaver (Versaler)</a> 	| upper case letters 	| små bogstaver |
+| <a name="stregkode">stregkode</a> 	| barcode |	|
+| <a name="studieområde">studieområde</a> 	| study area |	|
+| <a name="studiepladser">studiepladser</a> 	| study carrels, study spaces |	|
+| <a name="subskription">subskription</a> 	| standing order 	| stående order |
+| <a name="subskription">subskription</a> 	| standing order |	|
+| <a name="sygesikringsbevis">sygesikringsbevis</a> 	| national health insurance card (UK),<br>social security card (US) |	|
+| <a name="systematisere">systematisere</a> 	| classify |	|
+| <a name="systematisk opstilling">systematisk opstilling</a> 	| classified shelving |	|
+| <a name="tal">tal</a> 	| number, figure |	|
+| <a name="tidligere årgange">tidligere årgange</a> 	| back issues |	|
+| <a name="tidsskrift">tidsskrift</a> 	| journal |	|
+| <a name="tidsskrifthylde">tidsskrifthylde</a> 	| rack |	|
+| <a name="toårig">toårig</a> 	| biennial |	|
+| <a name="trunkering">trunkering</a> 	| truncation |	|
+| <a name="turnus">turnus</a> 	| rota |	|
+| <a name="udgiver">udgiver</a> 	| publisher |	|
+| <a name="udlåne (uden registrering)">udlåne (uden registrering)</a> 	| lend (to) |	|
+| <a name="udlåne (udlånsnotere)">udlåne (udlånsnotere)</a> 	| check-out books (to) |	|
+| <a name="udlånsafdeling">udlånsafdeling</a> 	| loan department |	|
+| <a name="udlånsautomat">udlånsautomat</a> 	| self-service counter |	|
+| <a name="udlånsskranke">udlånsskranke</a> 	| circulation desk |	|
+| <a name="udlånsskranke">udlånsskranke</a> 	| loan desk |	|
+| <a name="udstede et lånerkort (at)">udstede et lånerkort (at)</a> 	| issue a library card (to) |	|
+| <a name="under anskaffelse">under anskaffelse</a> 	| on order |	|
+| <a name="under transport">under transport</a> 	| in transfer |	|
+| <a name="undtagelse">undtagelse</a> 	| exception |	|
+| <a name="vagt (på)">vagt (på)</a> 	| duty (on) |	|
+| <a name="vagtplan">vagtplan</a> 	| schedule |	|
+| <a name="vejviser">vejviser</a> 	| directory |	|
+| <a name="verificere (at)">verificere (at)</a> 	| verify (to) |	|
+| <a name="versaler">versaler</a> 	| capital letters |	|
