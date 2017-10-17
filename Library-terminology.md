@@ -11,6 +11,8 @@ bibliotek.dk is the citizens’ portal to all the materials in Danish libraries.
 Source: http://www.dbc.dk/english/national-tasks-ny
 --->
 
+### DDB CMS
+DDB CMS is the danish libraries common website platform, maintained and developed by DDB in collaboration with libraries
 
 ### Danbib
 <!---
@@ -37,9 +39,11 @@ danMARC2 is the official Danish format for cataloging bibliographic data for lib
 
 (Source: [Wikipedia](https://da.wikipedia.org/wiki/DanMARC2) )
 
-### DBC / Danish Library Center
+### Data well
+(Danish: Databrønden) Data repository for bibliographic meta data in danish libraries maintained by [DBC](#dbc)
 
-[DBC](http://www.dbc.dk/english) is a public company, owned by [Local Government Denmark](#kl--local-government-denmark) and and the [Ministry of Culture](#ministry-of-culture-denmark). 
+### DBC
+[DBC](http://www.dbc.dk/english) (English: Danish Library Center) is a public company, owned by [Local Government Denmark](#kl--local-government-denmark) and and the [Ministry of Culture](#ministry-of-culture-denmark). 
 DBC’s main task is to develop and maintain the bibliographic and IT infrastructure in the Danish libraries on the national level:
 
 * By taking care of registration of books, music, AV materials, Internet documents, articles and reviews in newspapers and magazines in the National Bibliography.
