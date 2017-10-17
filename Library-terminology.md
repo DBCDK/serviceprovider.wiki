@@ -134,6 +134,31 @@ Refer to: [danMARC2](#danmarc2)
 ### Ministry of Culture (Denmark)
 The [Ministry of Culture Denmark](http://kum.dk/english) (Danish: Kulturministeriet) is a ministry of the Danish Government, with responsibility for culture, sport and media.
 
+### PID
+abbreviation of "Persistent IDentifier". 
+The intention to give digital objects a unique and permanent ID, which makes it possible to refer uniquely to the object. The PID concept also contains mechanisms that ensure that the object can always be found independently of changes in the object's location and organizational ownership.
+PID in the Data Well is combined of three elements: Library ID, collection and FAUST number (**ID**-_collection_:_**FAUST**_).
+
+| PID | Description |
+| --- | --- |
+| **870970**-_basis_:_**45578097**_ | Record from the Danish National Bibliography ("basis") produced by DBC ("870970") |
+| **726500**-_katalog_:_**110221959**_ | Local catalogue record ("katalog") from Roskilde Libraries ("726500") |
+
+A local variant may have the same ID number as a basic entry. This variant will normally only be exposed the that specific library - default is the "basis" record.
+
+There are three types of records:
+
+| Type | Content | Level |
+| --- | --- | --- |
+| Community record <br>(Fællesskabspost)| General meta record shared with all libraries. | Full cataloguing. |
+| Add-on record <br>(Påhængspost)| Local additions to a community record. | Partial cataloguing of local data |
+| Local record <br>(Lokalpost)| Meta record for a strictly local cataloguing - not to be shared with other libraries | Full cataloguing |
+
+
+
+
+
+
 ### RDA
 [Resource Description and Access (RDA)](https://en.wikipedia.org/wiki/Resource_Description_and_Access) is a standard for descriptive cataloguing initially released in June 2010,[1] providing instructions and guidelines on formulating bibliographic data. Intended for use by libraries and other cultural organizations such as museums and archives, RDA is the successor to Anglo-American Cataloguing Rules, Second Edition (AACR2).
 (Source: [Wikipedia](https://en.wikipedia.org/wiki/Resource_Description_and_Access))
