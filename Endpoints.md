@@ -20,8 +20,9 @@
   * [Search/search](#Search-search)
   * [Search/work](#Search-work)
 * [Status/](#Status-)
-  * [Status/user](#Status-user)
-  * [Status/renew](#Status-renew)
+  * [Status/user](#Statususer)
+  * [Status/renew](#statusrenew)
+
 
 
 # Client Authentification
