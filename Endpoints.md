@@ -1,31 +1,29 @@
 # End-points in Open Platform
 
-* [Client Authentification](client-authentification)
-  * [Anonymous user](anonymous-user)
-  * [Authenticated user](authenticated-user)
-* [CMS/](cms)
-  * [CMS/news](cmsnews)
-  * [CMS/library](cmslibrary)
-  * [CMS/events](cmsevents)
-* [Community/](community)
-* [Libraries](libraries)
-* [Order](order)
-  * [Order/availability](orderavailability)
-  * [Order/order](orderorder)
-* [Recommend](recommend)
-  * [Recommend/recommend](recommendrecommend)
-  * [Recommend/rank](recommendrank)
-* [Search](search)
-  * [Search/facets](searchfacets)
-  * [Search/search](searchsearch)
-  * [Search/work](searchwork)
-* [Status/](status)
-  * [Status/user](statususer)
-  * [Status/renew](statusrenew)
-
+* [Client Authentification](#client-authentification)
+  * [Anonymous user](#anonymous-user)
+  * [Authenticated user](#authenticated-user)
+* [CMS/](#cms)
+  * [CMS/news](#cmsnews)
+  * [CMS/library](#cmslibrary)
+  * [CMS/events](#cmsevents)
+* [Community/](#community)
+* [Libraries](#libraries)
+* [Order](#order)
+  * [Order/availability](#orderavailability)
+  * [Order/order](#orderorder)
+* [Recommend](#recommend)
+  * [Recommend/recommend](#recommendrecommend)
+  * [Recommend/rank](#recommendrank)
+* [Search](#search)
+  * [Search/facets](#searchfacets)
+  * [Search/search](#searchsearch)
+  * [Search/work](#searchwork)
+* [Status/](#status)
+  * [Status/user](#statususer)
+  * [Status/renew](#statusrenew)
 
 ***
-
 # Client Authentification
 ## Anonymous user
 ## Authenticated user
