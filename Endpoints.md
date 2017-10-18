@@ -30,8 +30,9 @@
 
 
 # CMS/
-/cms requsts information from (DDB CMS)[ddb-cms] websites with active (Ding Mobile Search module)[ding-mobile-search].
+/cms requsts information from [DDB CMS](Library-terminology#ddbcms) websites with active [Ding Mobile Search module](Library-terminologyding-mobile-search).
 End-points available are:
+
 
 | End-points | Description |
 | --- | --- |
@@ -43,7 +44,7 @@ End-points available are:
 
 ## CMS/library
 Use this as a primary source for Opening hours and use /[libraries](#libraries) as fall back.
-Only libraries using (DDB CMS)[Library-terminology#ddb-cms] amd have activated the (Ding Search Mobile)[Library-terminology#ding-search-mobile]-module will provide data via the /cms endpoint.
+Only libraries using [DDB CMS](Library-terminology#ddbcms) and have activated the (Ding Search Mobile)[Library-terminology#dingsearchmobile]-module will provide data via the /cms endpoint.
 
 ## CMS/events
 
@@ -60,7 +61,7 @@ List contains name, address geolocation, links to [OPAC](Library-terminology#opa
 # Order
 ## Order/availability
 ## Order/order
-/order is an end point for (ordering)[order] a specific title for delivery at any given branch. This requires that the user has already signed up at the library. Orders can be canceled using the very sam end-point and using the delete flag in combination with an order number.  Order numbers on active orders can be retrived fron /Status/user .
+/order is an end point for [ordering](Library-terminology#order) a specific title for delivery at any given branch. This requires that the user has already signed up at the library. Orders can be canceled using the very sam end-point and using the delete flag in combination with an order number.  Order numbers on active orders can be retrived fron /Status/user .
 
 
 # Recommend
@@ -82,10 +83,10 @@ Given a query with one or more arguments and logical combinations, # search # wi
 
 # Status/
 ## Status/user
-/status/user will given a library no an (UID)[user-id] return a list of the logged in users active (transactions)[user-transactions] like loans, orders/requests, orders ready for pickup (i.e. on-shelf), loans overdue, fees.
+/status/user will given a library no an [UID](Library-terminology#uid) return a list of the logged in users active [transactions](Library-terminology#userstatus) like loans, orders/requests, orders ready for pickup (i.e. on-shelf), loans overdue, fees.
 
 Please note that fee is just a total amount. No details are provided. Please refer to the OPAC or contact the library-
 
 ## Status/renew
-/Status/renew can (renew)[renew-loan] one specific loan (with loan number from /status/user) or all active loans.
+/Status/renew can [renew](Library-terminology#renewloan) one specific loan (with loan number from /status/user) or all active loans.
 
