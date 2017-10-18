@@ -17,6 +17,14 @@ Consist of two subfunctions:
 No copy available or user can not lend copy
 
 ```json
+"holdingstatus": {
+      "willLend": true,
+      "expectedDelivery": "2016-04-15"
+    },
+```
+Copy not available, but user can lend after expectedDelivery
+
+```json
         "orderPossible": true
 ```
 User can order title
